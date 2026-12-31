@@ -1,0 +1,45 @@
+# Go build output
+bin/
+/vitalfork
+*.exe
+*.test
+*.out
+*.prof
+coverage.*
+__debug_bin*
+
+# Go workspace and vendored modules
+go.work
+go.work.sum
+vendor/
+
+# Dashboard: installed packages and the bundle embedded in the Go binary.
+# Run "make build" after cloning, because go build needs the bundle.
+node_modules/
+cmd/vitalfork/dist/
+*.tsbuildinfo
+
+# Local caches, archives, logs and video work files
+.local/
+*.log
+
+# Local databases
+*.sqlite*
+*.db
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.token
+*.pem
+*.key
+
+# Large rendered recordings
+output/video/
+
+# Editor and system files
+.DS_Store
+.idea/
+.vscode/
+*.swp

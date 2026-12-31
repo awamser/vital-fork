@@ -1,0 +1,17 @@
+{
+  "name": "vitalfork",
+  "private": true,
+  "scripts": {
+    "check": "tsc --noEmit",
+    "build": "node build.cjs",
+    "test": "cd .. && go test ./cmd/vitalfork -run TestDashboard -count=1"
+  },
+  "dependencies": {
+    "react": "19.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.17",
+    "esbuild": "0.28.1",
+    "typescript": "5.9.3"
+  }
+}

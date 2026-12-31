@@ -1,0 +1,558 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "intake",
+        "status": "final",
+        "subject": {
+          "reference": "Patient/patient-f3a812"
+        },
+        "encounter": {
+          "reference": "Encounter/encounter-f3a812"
+        },
+        "code": {
+          "text": "Intake"
+        },
+        "category": [
+          {
+            "text": "History"
+          }
+        ],
+        "effectiveDateTime": "2026-12-01T08:00:00Z",
+        "issued": "2026-12-01T08:00:00Z",
+        "valueString": "The fictional patient reports fatigue and lightheadedness. The onset time is uncertain."
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "cough",
+        "status": "final",
+        "subject": {
+          "reference": "Patient/patient-f3a812"
+        },
+        "encounter": {
+          "reference": "Encounter/encounter-f3a812"
+        },
+        "code": {
+          "text": "Symptom history"
+        },
+        "category": [
+          {
+            "text": "History"
+          }
+        ],
+        "effectiveDateTime": "2026-12-01T08:05:00Z",
+        "issued": "2026-12-01T08:10:00Z",
+        "valueString": "The patient describes a new cough and chills overnight."
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "no-pain",
+        "status": "final",
+        "subject": {
+          "reference": "Patient/patient-f3a812"
+        },
+        "encounter": {
+          "reference": "Encounter/encounter-f3a812"
+        },
+        "code": {
+          "text": "Symptom history"
+        },
+        "category": [
+          {
+            "text": "History"
+          }
+        ],
+        "effectiveDateTime": "2026-12-01T08:05:00Z",
+        "issued": "2026-12-01T08:12:00Z",
+        "valueString": "The patient reports no chest pain at intake."
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "room-a",
+        "status": "final",
+        "subject": {
+          "reference": "Patient/patient-f3a812"
+        },
+        "encounter": {
+          "reference": "Encounter/encounter-f3a812"
+        },
+        "code": {
+          "text": "Oxygen saturation"
+        },
+        "category": [
+          {
+            "text": "Vitals"
+          }
+        ],
+        "effectiveDateTime": "2026-12-01T08:10:00Z",
+        "issued": "2026-12-01T08:15:00Z",
+        "valueString": "Oxygen saturation recorded as 98% on room air."
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "home-list",
+        "status": "final",
+        "subject": {
+          "reference": "Patient/patient-f3a812"
+        },
+        "encounter": {
+          "reference": "Encounter/encounter-f3a812"
+        },
+        "code": {
+          "text": "Home medication list"
+        },
+        "category": [
+          {
+            "text": "Medication"
+          }
+        ],
+        "effectiveDateTime": "2026-12-01T08:15:00Z",
+        "issued": "2026-12-01T08:25:00Z",
+        "valueString": "An inhaled bronchodilator is listed. The time of the last home dose is unknown."
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DiagnosticReport",
+        "id": "ecg-a",
+        "status": "final",
+        "subject": {
+          "reference": "Patient/patient-f3a812"
+        },
+        "encounter": {
+          "reference": "Encounter/encounter-f3a812"
+        },
+        "code": {
+          "text": "ECG report"
+        },
+        "category": [
+          {
+            "text": "Cardiac"
+          }
+        ],
+        "effectiveDateTime": "2026-12-01T08:35:00Z",
+        "issued": "2026-12-01T08:45:00Z",
+        "conclusion": "The report describes sinus rhythm without a new rhythm disturbance at the time of recording."
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "wheeze",
+        "status": "final",
+        "subject": {
+          "reference": "Patient/patient-f3a812"
+        },
+        "encounter": {
+          "reference": "Encounter/encounter-f3a812"
+        },
+        "code": {
+          "text": "Respiratory exam"
+        },
+        "category": [
+          {
+            "text": "Exam"
+          }
+        ],
+        "effectiveDateTime": "2026-12-01T08:45:00Z",
+        "issued": "2026-12-01T08:55:00Z",
+        "valueString": "The examiner documented wheezing and a cough."
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "inhaler",
+        "status": "final",
+        "subject": {
+          "reference": "Patient/patient-f3a812"
+        },
+        "encounter": {
+          "reference": "Encounter/encounter-f3a812"
+        },
+        "code": {
+          "text": "Administration record"
+        },
+        "category": [
+          {
+            "text": "Medication"
+          }
+        ],
+        "effectiveDateTime": "2026-12-01T09:10:00Z",
+        "issued": "2026-12-01T09:15:00Z",
+        "valueString": "An inhaled bronchodilator was documented at 09:10."
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "repeat",
+        "status": "final",
+        "subject": {
+          "reference": "Patient/patient-f3a812"
+        },
+        "encounter": {
+          "reference": "Encounter/encounter-f3a812"
+        },
+        "code": {
+          "text": "Repeat exam"
+        },
+        "category": [
+          {
+            "text": "Exam"
+          }
+        ],
+        "effectiveDateTime": "2026-12-01T09:25:00Z",
+        "issued": "2026-12-01T09:30:00Z",
+        "valueString": "The patient reports easier breathing. The examiner still hears wheezing."
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "palpitations",
+        "status": "final",
+        "subject": {
+          "reference": "Patient/patient-f3a812"
+        },
+        "encounter": {
+          "reference": "Encounter/encounter-f3a812"
+        },
+        "code": {
+          "text": "Patient report"
+        },
+        "category": [
+          {
+            "text": "History"
+          }
+        ],
+        "effectiveDateTime": "2026-12-01T09:30:00Z",
+        "issued": "2026-12-01T09:40:00Z",
+        "valueString": "The patient describes a racing heartbeat but cannot recall exactly when it began."
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "intake-low",
+        "status": "final",
+        "subject": {
+          "reference": "Patient/patient-f3a812"
+        },
+        "encounter": {
+          "reference": "Encounter/encounter-f3a812"
+        },
+        "code": {
+          "text": "Fluid intake history"
+        },
+        "category": [
+          {
+            "text": "History"
+          }
+        ],
+        "effectiveDateTime": "2026-12-01T09:35:00Z",
+        "issued": "2026-12-01T09:55:00Z",
+        "valueString": "The patient recalls drinking little since the previous evening. No intake volume is recorded."
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "specimen",
+        "status": "final",
+        "subject": {
+          "reference": "Patient/patient-f3a812"
+        },
+        "encounter": {
+          "reference": "Encounter/encounter-f3a812"
+        },
+        "code": {
+          "text": "Specimen log"
+        },
+        "category": [
+          {
+            "text": "Lab"
+          }
+        ],
+        "effectiveDateTime": "2026-12-01T09:58:00Z",
+        "issued": "2026-12-01T10:05:00Z",
+        "valueString": "A respiratory specimen was collected. The log contains no result."
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "room-b",
+        "status": "final",
+        "subject": {
+          "reference": "Patient/patient-f3a812"
+        },
+        "encounter": {
+          "reference": "Encounter/encounter-f3a812"
+        },
+        "code": {
+          "text": "Oxygen saturation"
+        },
+        "category": [
+          {
+            "text": "Vitals"
+          }
+        ],
+        "effectiveDateTime": "2026-12-01T10:00:00Z",
+        "issued": "2026-12-01T10:15:00Z",
+        "valueString": "Oxygen saturation recorded as 94% on room air."
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "quality",
+        "status": "final",
+        "subject": {
+          "reference": "Patient/patient-f3a812"
+        },
+        "encounter": {
+          "reference": "Encounter/encounter-f3a812"
+        },
+        "code": {
+          "text": "Measurement quality"
+        },
+        "category": [
+          {
+            "text": "Exam"
+          }
+        ],
+        "effectiveDateTime": "2026-12-01T10:00:00Z",
+        "issued": "2026-12-01T10:15:00Z",
+        "valueString": "The observer reports motion during the second oxygen saturation reading."
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DiagnosticReport",
+        "id": "ecg-b",
+        "status": "final",
+        "subject": {
+          "reference": "Patient/patient-f3a812"
+        },
+        "encounter": {
+          "reference": "Encounter/encounter-f3a812"
+        },
+        "code": {
+          "text": "Repeat ECG report"
+        },
+        "category": [
+          {
+            "text": "Cardiac"
+          }
+        ],
+        "effectiveDateTime": "2026-12-01T10:20:00Z",
+        "issued": "2026-12-01T10:30:00Z",
+        "conclusion": "The report describes sinus tachycardia and no new arrhythmia on this tracing."
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "room-c",
+        "status": "final",
+        "subject": {
+          "reference": "Patient/patient-f3a812"
+        },
+        "encounter": {
+          "reference": "Encounter/encounter-f3a812"
+        },
+        "code": {
+          "text": "Repeat oxygen saturation"
+        },
+        "category": [
+          {
+            "text": "Vitals"
+          }
+        ],
+        "effectiveDateTime": "2026-12-01T10:30:00Z",
+        "issued": "2026-12-01T10:35:00Z",
+        "valueString": "A repeat reading with a steady signal shows 97% on room air."
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "med-review",
+        "status": "final",
+        "subject": {
+          "reference": "Patient/patient-f3a812"
+        },
+        "encounter": {
+          "reference": "Encounter/encounter-f3a812"
+        },
+        "code": {
+          "text": "Medication reconciliation"
+        },
+        "category": [
+          {
+            "text": "Medication"
+          }
+        ],
+        "effectiveDateTime": "2026-12-01T10:35:00Z",
+        "issued": "2026-12-01T10:45:00Z",
+        "valueString": "The patient reports the first palpitations before the documented inhaler dose. Home dose timing remains unclear."
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DiagnosticReport",
+        "id": "film",
+        "status": "final",
+        "subject": {
+          "reference": "Patient/patient-f3a812"
+        },
+        "encounter": {
+          "reference": "Encounter/encounter-f3a812"
+        },
+        "code": {
+          "text": "Chest imaging report"
+        },
+        "category": [
+          {
+            "text": "Imaging"
+          }
+        ],
+        "effectiveDateTime": "2026-12-01T10:35:00Z",
+        "issued": "2026-12-01T11:00:00Z",
+        "conclusion": "The reader describes a small patchy opacity. The report leaves its cause uncertain."
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "fluid",
+        "status": "final",
+        "subject": {
+          "reference": "Patient/patient-f3a812"
+        },
+        "encounter": {
+          "reference": "Encounter/encounter-f3a812"
+        },
+        "code": {
+          "text": "Fluid balance note"
+        },
+        "category": [
+          {
+            "text": "Exam"
+          }
+        ],
+        "effectiveDateTime": "2026-12-01T10:50:00Z",
+        "issued": "2026-12-01T11:10:00Z",
+        "valueString": "The intake chart is incomplete. The examiner describes dry oral mucosa."
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DiagnosticReport",
+        "id": "rhythm",
+        "status": "final",
+        "subject": {
+          "reference": "Patient/patient-f3a812"
+        },
+        "encounter": {
+          "reference": "Encounter/encounter-f3a812"
+        },
+        "code": {
+          "text": "Monitoring report"
+        },
+        "category": [
+          {
+            "text": "Cardiac"
+          }
+        ],
+        "effectiveDateTime": "2026-12-01T11:30:00Z",
+        "issued": "2026-12-01T11:40:00Z",
+        "conclusion": "No sustained arrhythmia was captured during the recorded monitoring interval."
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DiagnosticReport",
+        "id": "panel",
+        "status": "final",
+        "subject": {
+          "reference": "Patient/patient-f3a812"
+        },
+        "encounter": {
+          "reference": "Encounter/encounter-f3a812"
+        },
+        "code": {
+          "text": "Respiratory panel"
+        },
+        "category": [
+          {
+            "text": "Lab"
+          }
+        ],
+        "effectiveDateTime": "2026-12-01T09:58:00Z",
+        "issued": "2026-12-01T12:00:00Z",
+        "conclusion": "The tested viral targets were not detected. The panel covers a limited set of targets."
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "recognition",
+        "status": "final",
+        "subject": {
+          "reference": "Patient/patient-f3a812"
+        },
+        "encounter": {
+          "reference": "Encounter/encounter-f3a812"
+        },
+        "code": {
+          "text": "Care team note"
+        },
+        "category": [
+          {
+            "text": "History"
+          }
+        ],
+        "effectiveDateTime": "2026-12-01T12:30:00Z",
+        "issued": "2026-12-01T12:30:00Z",
+        "valueString": "The fictional care team first documents concern for possible sepsis and asks for a senior review."
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "review",
+        "status": "final",
+        "subject": {
+          "reference": "Patient/patient-f3a812"
+        },
+        "encounter": {
+          "reference": "Encounter/encounter-f3a812"
+        },
+        "code": {
+          "text": "History clarification"
+        },
+        "category": [
+          {
+            "text": "History"
+          }
+        ],
+        "effectiveDateTime": "2026-12-01T12:30:00Z",
+        "issued": "2026-12-01T12:45:00Z",
+        "valueString": "The patient recalls both cough and reduced fluid intake before admission. Their order remains uncertain."
+      }
+    }
+  ]
+}
